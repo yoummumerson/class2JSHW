@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+
+    <body>
+<h1>Area calculator using JS</h1>
+<script>
+    var choice = prompt("Welcome to Perimeter Calculator.\n Please Enter your choice. \n1.Perimeter of Rectangle.\n2.Perimeter of Triangle.\n3.Perimeter of Square.\n4.Perimeter of Parallelogram")
+    if (choice == '1') {
+        var l = prompt('Enter the Length')
+        var b = prompt('Enter the Breadth')
+        var l2 = prompt('Enter the Length')
+        var b2 = prompt('Enter the Breadth')
+        var result = Number(l) + Number(b) + Number(l2) + Number(b2)
+        alert('The Perimeter is '+ result)
+    }
+     if (choice == '2') {
+        var h = prompt('Enter the Height')
+        var b = prompt('Enter the Base')
+        var l = prompt('Enter the Length')
+        var result = Number(h) + Number(b) + Number(l)
+        alert('The Perimeter is '+ result)
+     }
+      if (choice == '3') {
+        var r = prompt('Enter the Sides')
+        var result = Number(r) * 4
+        alert('The Area is '+ result)
+      }
+       if (choice == '4') {
+        var h = prompt('Enter the height')
+        var l = prompt('Enter the length')
+        var result = Number(h) * 2 + Number(l) * 2
+        alert('The Area is '+ result)
+       }
+</script>
+    </body>
+</html>
